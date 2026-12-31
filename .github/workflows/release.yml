@@ -110,7 +110,7 @@ jobs:
         run: tar -xzf frontend.tar.gz
       - name: Native FreeBSD build
         if: matrix.platform == 'freebsd'
-        uses: vmactions/freebsd-vm@c46abacb49f09938ca4e1702d15d836285d694cc # v1
+        uses: vmactions/freebsd-vm@6039daf7922cbb2e6f15e364505b13e777a06c45 # v1
         with:
           release: '14.3'
           arch: x86_64
